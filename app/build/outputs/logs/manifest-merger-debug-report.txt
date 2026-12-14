@@ -1,0 +1,481 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:2:1-52:12
+INJECTED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:2:1-52:12
+INJECTED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:2:1-52:12
+INJECTED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:2:1-52:12
+MERGED from [com.google.dagger:hilt-android:2.48] /home/pocketlinux/.gradle/caches/transforms-3/9e560be8ce6078f55d23a51a005feda7/transformed/jetified-hilt-android-2.48/AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.navigation:navigation-common:2.7.6] /home/pocketlinux/.gradle/caches/transforms-3/e62968ddcf2e9cb5334a8487d394cfeb/transformed/navigation-common-2.7.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] /home/pocketlinux/.gradle/caches/transforms-3/a0a64d7b4e7da915c84c4d1c5e4785b7/transformed/navigation-runtime-2.7.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] /home/pocketlinux/.gradle/caches/transforms-3/88e5b0f8c4a976d9864cfe3818dc2d18/transformed/navigation-common-ktx-2.7.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] /home/pocketlinux/.gradle/caches/transforms-3/810fc220750ca9095c169df5c917d235/transformed/navigation-runtime-ktx-2.7.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.6] /home/pocketlinux/.gradle/caches/transforms-3/58e7eb0f3749a4f45bdc03a900182974/transformed/jetified-navigation-compose-2.7.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.constraintlayout:constraintlayout-compose:1.0.1] /home/pocketlinux/.gradle/caches/transforms-3/e044949803c7d451958b7dd7cb4a66b4/transformed/jetified-constraintlayout-compose-1.0.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.1] /home/pocketlinux/.gradle/caches/transforms-3/2d616bce313b7eebe5580aa6eb81d580/transformed/fragment-1.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.loader:loader:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/46d65a60880de5307e523adb676d34b5/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt:coil-compose:2.5.0] /home/pocketlinux/.gradle/caches/transforms-3/ed79be76879a56e0e98a359dbdeab5a3/transformed/jetified-coil-compose-2.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.5.0] /home/pocketlinux/.gradle/caches/transforms-3/4fd53fc8ecf259db6919735bb5b7ac6d/transformed/jetified-coil-compose-base-2.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.2.0] /home/pocketlinux/.gradle/caches/transforms-3/ad517b719679c787c859f47a71f39ef2/transformed/jetified-material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.animation:animation-core-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/d4eb3de48f04729f4850606bcd99fb1f/transformed/jetified-animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/4f1e1eeab5e17837fe66ae463e94718c/transformed/jetified-material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/96a7c96dc0a016cf227db9adeaf8f23c/transformed/jetified-material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/57794311a57cacd86588659aad21618d/transformed/jetified-animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/2dff709aa823598988dc2fbda187561a/transformed/jetified-ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/c95f0ccbd672e030fc22d882f89b443d/transformed/jetified-ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/d3bc8abce2ab5ae4c144225f8d22cfaa/transformed/jetified-ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/5b72de22192eb19638b58ab08876d5ed/transformed/jetified-ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/55af9ebd51b9953c9181f5abb78ba8bd/transformed/jetified-ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/d282d1872dcc475a3d1500cca575d40e/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/98e79bc21b348f3c05b24bb0e5e4091b/transformed/jetified-ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/41cc309fa546b4ac9d2e8cd4e43f0583/transformed/jetified-ui-test-manifest-1.6.1/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/0a34b6055632b8fc5a78f400d9ac1442/transformed/jetified-ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/025d5092ebde78e225d58c381eb2aaf7/transformed/jetified-material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/11ae274a10b9ba50f17978be4572243a/transformed/jetified-foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/7214dfdfe9cf0a36b11a9e85dd4e84ed/transformed/jetified-foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/pocketlinux/.gradle/caches/transforms-3/5387f29ad304c332593c58f2c8386bab/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/60892e3eb717e8e28218338dc17e17c8/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/a79422ece4ee460bf1335e1499d9828a/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/9c397885c2ab34a82de74176e3deef05/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/dae6e373abcb653c36ee966f773d78e8/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/d742e8184067301ef553e398b5afdbf4/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/1feebaa9d323688b7ec891c4c974c0ce/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/pocketlinux/.gradle/caches/transforms-3/7d9552cbcc8ebddd2e9344e6098db52d/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/pocketlinux/.gradle/caches/transforms-3/845dec70945aae43c3a63020b2c71f9f/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/5b21f51fc0297c1d4784199b979fd959/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt:coil:2.5.0] /home/pocketlinux/.gradle/caches/transforms-3/61300b9679b4f856e7381ab6bd06cfe8/transformed/jetified-coil-2.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.5.0] /home/pocketlinux/.gradle/caches/transforms-3/1c5a711a2c67faa1654227b911c2ffd1/transformed/jetified-coil-base-2.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/b7ae242a2b995b9a17d2a1665f714357/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/478d2fb433e017d1231dba43c491d9c4/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/24b0c4ef0242f71cccf2b59289a428b2/transformed/jetified-lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/pocketlinux/.gradle/caches/transforms-3/1849f8ebd0f2b028f89a9314236453a2/transformed/jetified-accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.ui:ui-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/6bd811cf9e9c818e19e80713997f4234/transformed/jetified-ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] /home/pocketlinux/.gradle/caches/transforms-3/20a209046869d53f0768baa8dd4ef35d/transformed/jetified-activity-ktx-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.8.2] /home/pocketlinux/.gradle/caches/transforms-3/1a56fed3036eef33481d50dc96facb6b/transformed/jetified-activity-compose-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.2] /home/pocketlinux/.gradle/caches/transforms-3/7933c047c5bbadcac6e5067d74529001/transformed/jetified-activity-1.8.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/1e8cf3c93a69c226b0ab6c9c2e22c889/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/5b19229162885cf4dc81af6b851ce5f9/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/2281534bc1cedf10c9c5f5a14b3f5720/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/b0b735b03b35e2f7a358b70cfaf676df/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/pocketlinux/.gradle/caches/transforms-3/bfa6da6b9b5a35b904a4522d9fa94b63/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/pocketlinux/.gradle/caches/transforms-3/2e810da265ff29a68d25c05e247a38e6/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/b712bda9c8888cacfa0d3d975e4eb253/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/69908b87a3c512d773912835159f2e9c/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] /home/pocketlinux/.gradle/caches/transforms-3/3a3253307aee03a8a6a6662e8d906f5f/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /home/pocketlinux/.gradle/caches/transforms-3/1f63496bec4103a27ea2c6c9a0a72809/transformed/jetified-room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/pocketlinux/.gradle/caches/transforms-3/a489767a0ee0d9246838014996be3090/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/pocketlinux/.gradle/caches/transforms-3/828907947eb3d32cf8e6163fe34a7bf4/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/c85420c141e2636e35ee121f943cdf05/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/7963f5b82c10e642a4e8a458e6903995/transformed/jetified-runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/pocketlinux/.gradle/caches/transforms-3/091aed5467efa9163de3afdf5fcf7d7d/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/pocketlinux/.gradle/caches/transforms-3/4d2916b2c505b828f9579d850c200077/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/pocketlinux/.gradle/caches/transforms-3/6d2eac247369dd83e8fbad65573042c8/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/f3f2261b2fefee79a0bf387e9e8c19e8/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/pocketlinux/.gradle/caches/transforms-3/8b3c4d47055d17fff10e04794dd15f80/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/ac5b391429099a0fbf00419c2c8daf15/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /home/pocketlinux/.gradle/caches/transforms-3/2f5aa6a8a4609ea329c2cdedfd5520bb/transformed/exifinterface-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.48] /home/pocketlinux/.gradle/caches/transforms-3/08850c5f963401ccc9cb86a9888594a8/transformed/jetified-dagger-lint-aar-2.48/AndroidManifest.xml:16:1-19:12
+MERGED from [com.google.android.gms:play-services-tasks:16.0.1] /home/pocketlinux/.gradle/caches/transforms-3/905292cdaf96ed30e57a2e4cd526f5a2/transformed/jetified-play-services-tasks-16.0.1/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-basement:16.0.1] /home/pocketlinux/.gradle/caches/transforms-3/3c0d87f6dda16b0622cb81ac6dce470b/transformed/jetified-play-services-basement-16.0.1/AndroidManifest.xml:17:1-28:12
+	package
+		INJECTED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:5:5-67
+	android:name
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:5:22-64
+uses-permission#android.permission.VIBRATE
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:6:5-66
+	android:name
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:6:22-63
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:7:5-77
+	android:name
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:7:22-74
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:8:5-68
+	android:name
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:8:22-65
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:9:5-77
+	android:name
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:9:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_DATA_SYNC
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:10:5-87
+	android:name
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:10:22-84
+application
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:12:5-50:19
+INJECTED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:12:5-50:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/41cc309fa546b4ac9d2e8cd4e43f0583/transformed/jetified-ui-test-manifest-1.6.1/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/41cc309fa546b4ac9d2e8cd4e43f0583/transformed/jetified-ui-test-manifest-1.6.1/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/0a34b6055632b8fc5a78f400d9ac1442/transformed/jetified-ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/0a34b6055632b8fc5a78f400d9ac1442/transformed/jetified-ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/pocketlinux/.gradle/caches/transforms-3/5387f29ad304c332593c58f2c8386bab/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/pocketlinux/.gradle/caches/transforms-3/5387f29ad304c332593c58f2c8386bab/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/a79422ece4ee460bf1335e1499d9828a/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/a79422ece4ee460bf1335e1499d9828a/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.room:room-runtime:2.6.1] /home/pocketlinux/.gradle/caches/transforms-3/3a3253307aee03a8a6a6662e8d906f5f/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /home/pocketlinux/.gradle/caches/transforms-3/3a3253307aee03a8a6a6662e8d906f5f/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/pocketlinux/.gradle/caches/transforms-3/4d2916b2c505b828f9579d850c200077/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/pocketlinux/.gradle/caches/transforms-3/4d2916b2c505b828f9579d850c200077/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/pocketlinux/.gradle/caches/transforms-3/8b3c4d47055d17fff10e04794dd15f80/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/pocketlinux/.gradle/caches/transforms-3/8b3c4d47055d17fff10e04794dd15f80/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [com.google.android.gms:play-services-tasks:16.0.1] /home/pocketlinux/.gradle/caches/transforms-3/905292cdaf96ed30e57a2e4cd526f5a2/transformed/jetified-play-services-tasks-16.0.1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-tasks:16.0.1] /home/pocketlinux/.gradle/caches/transforms-3/905292cdaf96ed30e57a2e4cd526f5a2/transformed/jetified-play-services-tasks-16.0.1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-basement:16.0.1] /home/pocketlinux/.gradle/caches/transforms-3/3c0d87f6dda16b0622cb81ac6dce470b/transformed/jetified-play-services-basement-16.0.1/AndroidManifest.xml:22:5-26:19
+MERGED from [com.google.android.gms:play-services-basement:16.0.1] /home/pocketlinux/.gradle/caches/transforms-3/3c0d87f6dda16b0622cb81ac6dce470b/transformed/jetified-play-services-basement-16.0.1/AndroidManifest.xml:22:5-26:19
+	android:extractNativeLibs
+		INJECTED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:20:9-35
+	android:label
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:18:9-41
+	android:fullBackupContent
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:16:9-54
+	android:roundIcon
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:19:9-54
+	tools:targetApi
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:22:9-29
+	android:icon
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:17:9-43
+	android:allowBackup
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:14:9-35
+	android:theme
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:21:9-51
+	android:dataExtractionRules
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:15:9-65
+	android:name
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:13:9-43
+activity#com.ngas.smctrader.MainActivity
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:24:9-34:20
+	android:label
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:27:13-45
+	android:windowSoftInputMode
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:29:13-55
+	android:exported
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:26:13-36
+	android:theme
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:28:13-55
+	android:name
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:25:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:30:13-33:29
+action#android.intent.action.MAIN
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:31:17-69
+	android:name
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:31:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:32:17-77
+	android:name
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:32:27-74
+service#com.ngas.smctrader.manager.TradingForegroundService
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:36:9-39:56
+	android:exported
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:38:13-37
+	android:foregroundServiceType
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:39:13-53
+	android:name
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:37:13-61
+receiver#com.ngas.smctrader.manager.BootReceiver
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:41:9-48:20
+	android:enabled
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:44:13-35
+	android:exported
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:43:13-36
+	android:name
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:42:13-49
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:45:13-47:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:46:17-79
+	android:name
+		ADDED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml:46:25-76
+uses-sdk
+INJECTED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml
+INJECTED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml
+MERGED from [com.google.dagger:hilt-android:2.48] /home/pocketlinux/.gradle/caches/transforms-3/9e560be8ce6078f55d23a51a005feda7/transformed/jetified-hilt-android-2.48/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.48] /home/pocketlinux/.gradle/caches/transforms-3/9e560be8ce6078f55d23a51a005feda7/transformed/jetified-hilt-android-2.48/AndroidManifest.xml:18:3-42
+MERGED from [androidx.navigation:navigation-common:2.7.6] /home/pocketlinux/.gradle/caches/transforms-3/e62968ddcf2e9cb5334a8487d394cfeb/transformed/navigation-common-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.6] /home/pocketlinux/.gradle/caches/transforms-3/e62968ddcf2e9cb5334a8487d394cfeb/transformed/navigation-common-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] /home/pocketlinux/.gradle/caches/transforms-3/a0a64d7b4e7da915c84c4d1c5e4785b7/transformed/navigation-runtime-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] /home/pocketlinux/.gradle/caches/transforms-3/a0a64d7b4e7da915c84c4d1c5e4785b7/transformed/navigation-runtime-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] /home/pocketlinux/.gradle/caches/transforms-3/88e5b0f8c4a976d9864cfe3818dc2d18/transformed/navigation-common-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] /home/pocketlinux/.gradle/caches/transforms-3/88e5b0f8c4a976d9864cfe3818dc2d18/transformed/navigation-common-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] /home/pocketlinux/.gradle/caches/transforms-3/810fc220750ca9095c169df5c917d235/transformed/navigation-runtime-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] /home/pocketlinux/.gradle/caches/transforms-3/810fc220750ca9095c169df5c917d235/transformed/navigation-runtime-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.6] /home/pocketlinux/.gradle/caches/transforms-3/58e7eb0f3749a4f45bdc03a900182974/transformed/jetified-navigation-compose-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.6] /home/pocketlinux/.gradle/caches/transforms-3/58e7eb0f3749a4f45bdc03a900182974/transformed/jetified-navigation-compose-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout-compose:1.0.1] /home/pocketlinux/.gradle/caches/transforms-3/e044949803c7d451958b7dd7cb4a66b4/transformed/jetified-constraintlayout-compose-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.constraintlayout:constraintlayout-compose:1.0.1] /home/pocketlinux/.gradle/caches/transforms-3/e044949803c7d451958b7dd7cb4a66b4/transformed/jetified-constraintlayout-compose-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.1] /home/pocketlinux/.gradle/caches/transforms-3/2d616bce313b7eebe5580aa6eb81d580/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.1] /home/pocketlinux/.gradle/caches/transforms-3/2d616bce313b7eebe5580aa6eb81d580/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.loader:loader:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/46d65a60880de5307e523adb676d34b5/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/46d65a60880de5307e523adb676d34b5/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil-compose:2.5.0] /home/pocketlinux/.gradle/caches/transforms-3/ed79be76879a56e0e98a359dbdeab5a3/transformed/jetified-coil-compose-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.5.0] /home/pocketlinux/.gradle/caches/transforms-3/ed79be76879a56e0e98a359dbdeab5a3/transformed/jetified-coil-compose-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.5.0] /home/pocketlinux/.gradle/caches/transforms-3/4fd53fc8ecf259db6919735bb5b7ac6d/transformed/jetified-coil-compose-base-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.5.0] /home/pocketlinux/.gradle/caches/transforms-3/4fd53fc8ecf259db6919735bb5b7ac6d/transformed/jetified-coil-compose-base-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.0] /home/pocketlinux/.gradle/caches/transforms-3/ad517b719679c787c859f47a71f39ef2/transformed/jetified-material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.0] /home/pocketlinux/.gradle/caches/transforms-3/ad517b719679c787c859f47a71f39ef2/transformed/jetified-material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/d4eb3de48f04729f4850606bcd99fb1f/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/d4eb3de48f04729f4850606bcd99fb1f/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/4f1e1eeab5e17837fe66ae463e94718c/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/4f1e1eeab5e17837fe66ae463e94718c/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/96a7c96dc0a016cf227db9adeaf8f23c/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/96a7c96dc0a016cf227db9adeaf8f23c/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/57794311a57cacd86588659aad21618d/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/57794311a57cacd86588659aad21618d/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/2dff709aa823598988dc2fbda187561a/transformed/jetified-ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/2dff709aa823598988dc2fbda187561a/transformed/jetified-ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/c95f0ccbd672e030fc22d882f89b443d/transformed/jetified-ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/c95f0ccbd672e030fc22d882f89b443d/transformed/jetified-ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/d3bc8abce2ab5ae4c144225f8d22cfaa/transformed/jetified-ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/d3bc8abce2ab5ae4c144225f8d22cfaa/transformed/jetified-ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/5b72de22192eb19638b58ab08876d5ed/transformed/jetified-ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/5b72de22192eb19638b58ab08876d5ed/transformed/jetified-ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/55af9ebd51b9953c9181f5abb78ba8bd/transformed/jetified-ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/55af9ebd51b9953c9181f5abb78ba8bd/transformed/jetified-ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/d282d1872dcc475a3d1500cca575d40e/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/d282d1872dcc475a3d1500cca575d40e/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/98e79bc21b348f3c05b24bb0e5e4091b/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/98e79bc21b348f3c05b24bb0e5e4091b/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/41cc309fa546b4ac9d2e8cd4e43f0583/transformed/jetified-ui-test-manifest-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/41cc309fa546b4ac9d2e8cd4e43f0583/transformed/jetified-ui-test-manifest-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/0a34b6055632b8fc5a78f400d9ac1442/transformed/jetified-ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/0a34b6055632b8fc5a78f400d9ac1442/transformed/jetified-ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/025d5092ebde78e225d58c381eb2aaf7/transformed/jetified-material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/025d5092ebde78e225d58c381eb2aaf7/transformed/jetified-material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/11ae274a10b9ba50f17978be4572243a/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/11ae274a10b9ba50f17978be4572243a/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/7214dfdfe9cf0a36b11a9e85dd4e84ed/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/7214dfdfe9cf0a36b11a9e85dd4e84ed/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/pocketlinux/.gradle/caches/transforms-3/5387f29ad304c332593c58f2c8386bab/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/pocketlinux/.gradle/caches/transforms-3/5387f29ad304c332593c58f2c8386bab/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/60892e3eb717e8e28218338dc17e17c8/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/60892e3eb717e8e28218338dc17e17c8/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/a79422ece4ee460bf1335e1499d9828a/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/a79422ece4ee460bf1335e1499d9828a/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/9c397885c2ab34a82de74176e3deef05/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/9c397885c2ab34a82de74176e3deef05/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/dae6e373abcb653c36ee966f773d78e8/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/dae6e373abcb653c36ee966f773d78e8/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/d742e8184067301ef553e398b5afdbf4/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/d742e8184067301ef553e398b5afdbf4/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/1feebaa9d323688b7ec891c4c974c0ce/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/1feebaa9d323688b7ec891c4c974c0ce/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/pocketlinux/.gradle/caches/transforms-3/7d9552cbcc8ebddd2e9344e6098db52d/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/pocketlinux/.gradle/caches/transforms-3/7d9552cbcc8ebddd2e9344e6098db52d/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/pocketlinux/.gradle/caches/transforms-3/845dec70945aae43c3a63020b2c71f9f/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/pocketlinux/.gradle/caches/transforms-3/845dec70945aae43c3a63020b2c71f9f/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/5b21f51fc0297c1d4784199b979fd959/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/5b21f51fc0297c1d4784199b979fd959/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil:2.5.0] /home/pocketlinux/.gradle/caches/transforms-3/61300b9679b4f856e7381ab6bd06cfe8/transformed/jetified-coil-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.5.0] /home/pocketlinux/.gradle/caches/transforms-3/61300b9679b4f856e7381ab6bd06cfe8/transformed/jetified-coil-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.5.0] /home/pocketlinux/.gradle/caches/transforms-3/1c5a711a2c67faa1654227b911c2ffd1/transformed/jetified-coil-base-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.5.0] /home/pocketlinux/.gradle/caches/transforms-3/1c5a711a2c67faa1654227b911c2ffd1/transformed/jetified-coil-base-2.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/b7ae242a2b995b9a17d2a1665f714357/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/b7ae242a2b995b9a17d2a1665f714357/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/478d2fb433e017d1231dba43c491d9c4/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/478d2fb433e017d1231dba43c491d9c4/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/24b0c4ef0242f71cccf2b59289a428b2/transformed/jetified-lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/24b0c4ef0242f71cccf2b59289a428b2/transformed/jetified-lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/pocketlinux/.gradle/caches/transforms-3/1849f8ebd0f2b028f89a9314236453a2/transformed/jetified-accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /home/pocketlinux/.gradle/caches/transforms-3/1849f8ebd0f2b028f89a9314236453a2/transformed/jetified-accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/6bd811cf9e9c818e19e80713997f4234/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/6bd811cf9e9c818e19e80713997f4234/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /home/pocketlinux/.gradle/caches/transforms-3/20a209046869d53f0768baa8dd4ef35d/transformed/jetified-activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /home/pocketlinux/.gradle/caches/transforms-3/20a209046869d53f0768baa8dd4ef35d/transformed/jetified-activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] /home/pocketlinux/.gradle/caches/transforms-3/1a56fed3036eef33481d50dc96facb6b/transformed/jetified-activity-compose-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] /home/pocketlinux/.gradle/caches/transforms-3/1a56fed3036eef33481d50dc96facb6b/transformed/jetified-activity-compose-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.2] /home/pocketlinux/.gradle/caches/transforms-3/7933c047c5bbadcac6e5067d74529001/transformed/jetified-activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] /home/pocketlinux/.gradle/caches/transforms-3/7933c047c5bbadcac6e5067d74529001/transformed/jetified-activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/1e8cf3c93a69c226b0ab6c9c2e22c889/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/1e8cf3c93a69c226b0ab6c9c2e22c889/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/5b19229162885cf4dc81af6b851ce5f9/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/5b19229162885cf4dc81af6b851ce5f9/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/2281534bc1cedf10c9c5f5a14b3f5720/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/2281534bc1cedf10c9c5f5a14b3f5720/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/b0b735b03b35e2f7a358b70cfaf676df/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/b0b735b03b35e2f7a358b70cfaf676df/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/pocketlinux/.gradle/caches/transforms-3/bfa6da6b9b5a35b904a4522d9fa94b63/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/pocketlinux/.gradle/caches/transforms-3/bfa6da6b9b5a35b904a4522d9fa94b63/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/pocketlinux/.gradle/caches/transforms-3/2e810da265ff29a68d25c05e247a38e6/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/pocketlinux/.gradle/caches/transforms-3/2e810da265ff29a68d25c05e247a38e6/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/b712bda9c8888cacfa0d3d975e4eb253/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/b712bda9c8888cacfa0d3d975e4eb253/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/69908b87a3c512d773912835159f2e9c/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/69908b87a3c512d773912835159f2e9c/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /home/pocketlinux/.gradle/caches/transforms-3/3a3253307aee03a8a6a6662e8d906f5f/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /home/pocketlinux/.gradle/caches/transforms-3/3a3253307aee03a8a6a6662e8d906f5f/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /home/pocketlinux/.gradle/caches/transforms-3/1f63496bec4103a27ea2c6c9a0a72809/transformed/jetified-room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /home/pocketlinux/.gradle/caches/transforms-3/1f63496bec4103a27ea2c6c9a0a72809/transformed/jetified-room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/pocketlinux/.gradle/caches/transforms-3/a489767a0ee0d9246838014996be3090/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /home/pocketlinux/.gradle/caches/transforms-3/a489767a0ee0d9246838014996be3090/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/pocketlinux/.gradle/caches/transforms-3/828907947eb3d32cf8e6163fe34a7bf4/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /home/pocketlinux/.gradle/caches/transforms-3/828907947eb3d32cf8e6163fe34a7bf4/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/c85420c141e2636e35ee121f943cdf05/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/c85420c141e2636e35ee121f943cdf05/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/7963f5b82c10e642a4e8a458e6903995/transformed/jetified-runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/7963f5b82c10e642a4e8a458e6903995/transformed/jetified-runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/pocketlinux/.gradle/caches/transforms-3/091aed5467efa9163de3afdf5fcf7d7d/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/pocketlinux/.gradle/caches/transforms-3/091aed5467efa9163de3afdf5fcf7d7d/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/pocketlinux/.gradle/caches/transforms-3/4d2916b2c505b828f9579d850c200077/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/pocketlinux/.gradle/caches/transforms-3/4d2916b2c505b828f9579d850c200077/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/pocketlinux/.gradle/caches/transforms-3/6d2eac247369dd83e8fbad65573042c8/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/pocketlinux/.gradle/caches/transforms-3/6d2eac247369dd83e8fbad65573042c8/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/f3f2261b2fefee79a0bf387e9e8c19e8/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/f3f2261b2fefee79a0bf387e9e8c19e8/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/pocketlinux/.gradle/caches/transforms-3/8b3c4d47055d17fff10e04794dd15f80/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/pocketlinux/.gradle/caches/transforms-3/8b3c4d47055d17fff10e04794dd15f80/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/ac5b391429099a0fbf00419c2c8daf15/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/pocketlinux/.gradle/caches/transforms-3/ac5b391429099a0fbf00419c2c8daf15/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /home/pocketlinux/.gradle/caches/transforms-3/2f5aa6a8a4609ea329c2cdedfd5520bb/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /home/pocketlinux/.gradle/caches/transforms-3/2f5aa6a8a4609ea329c2cdedfd5520bb/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.dagger:dagger-lint-aar:2.48] /home/pocketlinux/.gradle/caches/transforms-3/08850c5f963401ccc9cb86a9888594a8/transformed/jetified-dagger-lint-aar-2.48/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.48] /home/pocketlinux/.gradle/caches/transforms-3/08850c5f963401ccc9cb86a9888594a8/transformed/jetified-dagger-lint-aar-2.48/AndroidManifest.xml:18:3-42
+MERGED from [com.google.android.gms:play-services-tasks:16.0.1] /home/pocketlinux/.gradle/caches/transforms-3/905292cdaf96ed30e57a2e4cd526f5a2/transformed/jetified-play-services-tasks-16.0.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-tasks:16.0.1] /home/pocketlinux/.gradle/caches/transforms-3/905292cdaf96ed30e57a2e4cd526f5a2/transformed/jetified-play-services-tasks-16.0.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-basement:16.0.1] /home/pocketlinux/.gradle/caches/transforms-3/3c0d87f6dda16b0622cb81ac6dce470b/transformed/jetified-play-services-basement-16.0.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-basement:16.0.1] /home/pocketlinux/.gradle/caches/transforms-3/3c0d87f6dda16b0622cb81ac6dce470b/transformed/jetified-play-services-basement-16.0.1/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/pocketlinux/ngas-smc-trader/app/src/main/AndroidManifest.xml
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/41cc309fa546b4ac9d2e8cd4e43f0583/transformed/jetified-ui-test-manifest-1.6.1/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/41cc309fa546b4ac9d2e8cd4e43f0583/transformed/jetified-ui-test-manifest-1.6.1/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/41cc309fa546b4ac9d2e8cd4e43f0583/transformed/jetified-ui-test-manifest-1.6.1/AndroidManifest.xml:24:13-63
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/0a34b6055632b8fc5a78f400d9ac1442/transformed/jetified-ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/0a34b6055632b8fc5a78f400d9ac1442/transformed/jetified-ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/pocketlinux/.gradle/caches/transforms-3/0a34b6055632b8fc5a78f400d9ac1442/transformed/jetified-ui-tooling-release/AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/pocketlinux/.gradle/caches/transforms-3/5387f29ad304c332593c58f2c8386bab/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/a79422ece4ee460bf1335e1499d9828a/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/a79422ece4ee460bf1335e1499d9828a/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/pocketlinux/.gradle/caches/transforms-3/8b3c4d47055d17fff10e04794dd15f80/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/pocketlinux/.gradle/caches/transforms-3/8b3c4d47055d17fff10e04794dd15f80/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/pocketlinux/.gradle/caches/transforms-3/5387f29ad304c332593c58f2c8386bab/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/pocketlinux/.gradle/caches/transforms-3/5387f29ad304c332593c58f2c8386bab/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/pocketlinux/.gradle/caches/transforms-3/5387f29ad304c332593c58f2c8386bab/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/pocketlinux/.gradle/caches/transforms-3/5387f29ad304c332593c58f2c8386bab/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/pocketlinux/.gradle/caches/transforms-3/5387f29ad304c332593c58f2c8386bab/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/pocketlinux/.gradle/caches/transforms-3/5387f29ad304c332593c58f2c8386bab/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/pocketlinux/.gradle/caches/transforms-3/5387f29ad304c332593c58f2c8386bab/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/a79422ece4ee460bf1335e1499d9828a/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/a79422ece4ee460bf1335e1499d9828a/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/pocketlinux/.gradle/caches/transforms-3/a79422ece4ee460bf1335e1499d9828a/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+permission#com.ngas.smctrader.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+uses-permission#com.ngas.smctrader.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/pocketlinux/.gradle/caches/transforms-3/f3707d43f78c1cb43ea3b30ecc4818a5/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /home/pocketlinux/.gradle/caches/transforms-3/3a3253307aee03a8a6a6662e8d906f5f/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/pocketlinux/.gradle/caches/transforms-3/3a3253307aee03a8a6a6662e8d906f5f/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/pocketlinux/.gradle/caches/transforms-3/3a3253307aee03a8a6a6662e8d906f5f/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/pocketlinux/.gradle/caches/transforms-3/3a3253307aee03a8a6a6662e8d906f5f/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] /home/pocketlinux/.gradle/caches/transforms-3/3a3253307aee03a8a6a6662e8d906f5f/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/pocketlinux/.gradle/caches/transforms-3/cbd05f5a3ad50c977635cad582ef6a5c/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:16.0.1] /home/pocketlinux/.gradle/caches/transforms-3/3c0d87f6dda16b0622cb81ac6dce470b/transformed/jetified-play-services-basement-16.0.1/AndroidManifest.xml:23:9-25:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:16.0.1] /home/pocketlinux/.gradle/caches/transforms-3/3c0d87f6dda16b0622cb81ac6dce470b/transformed/jetified-play-services-basement-16.0.1/AndroidManifest.xml:25:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:16.0.1] /home/pocketlinux/.gradle/caches/transforms-3/3c0d87f6dda16b0622cb81ac6dce470b/transformed/jetified-play-services-basement-16.0.1/AndroidManifest.xml:24:13-58
