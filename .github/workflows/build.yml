@@ -9,6 +9,12 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
+      - name: Create dummy local.properties
+        run: |
+          echo "ANGEL_API_KEY=dummy" > local.properties
+          echo "ANGEL_CLIENT_ID=dummy" >> local.properties
+          echo "ANGEL_PASSWORD=dummy" >> local.properties
+          echo "ANGEL_TOTP_SECRET=dummy" >> local.properties
       - name: Build Debug APK
         run: chmod +x gradlew && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
