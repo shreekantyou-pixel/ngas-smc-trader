@@ -100,7 +100,7 @@ object TradingColors {
     val GridColor = Color(0xFF333333)
     val TextPrimary = Color.White
     val TextSecondary = Color(0xFFB0B0B0)
-}
+// }
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

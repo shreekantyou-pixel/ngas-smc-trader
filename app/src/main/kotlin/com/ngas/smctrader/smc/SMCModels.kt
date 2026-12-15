@@ -156,9 +156,6 @@ data class OrderBlock(
         }
     }
 
-    copy fun withStrength(newStrength: OBStrength) = copy(strength = newStrength)
-    copy fun withTestCount(newCount: Int) = copy(testCount = newCount)
-    copy fun withMitigated(mitigated: Boolean) = copy(isMitigated = mitigated)
 }
 
 @Serializable

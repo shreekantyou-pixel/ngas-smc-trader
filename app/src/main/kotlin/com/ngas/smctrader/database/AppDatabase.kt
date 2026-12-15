@@ -66,7 +66,7 @@ abstract class AppDatabase : RoomDatabase() {
             }
         }
     }
-}
+// }
 
 // ============================================================
 // ENTITIES
@@ -176,7 +176,7 @@ data class AppSettingsEntity(
     @PrimaryKey val key: String,
     val value: String,
     val updatedAt: Long = System.currentTimeMillis()
-)
+// )
 
 // ============================================================
 // DAOs
@@ -308,7 +308,7 @@ interface AppSettingsDao {
 
     @Query("DELETE FROM app_settings WHERE key = :key")
     suspend fun deleteSetting(key: String): Int
-}
+// }
 
 // ============================================================
 // TYPE CONVERTERS
